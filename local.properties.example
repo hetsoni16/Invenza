@@ -1,0 +1,9 @@
+# Copy this file to local.properties (gitignored) and fill in your values.
+# Android Studio automatically adds sdk.dir when you open the project.
+sdk.dir=C\:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+
+# Supabase Dashboard -> Project Settings -> API
+# Use ONLY the Project URL and the publishable (or legacy anon) key.
+# NEVER put your service_role / secret key inside an Android app.
+SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
+SUPABASE_KEY=YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY
